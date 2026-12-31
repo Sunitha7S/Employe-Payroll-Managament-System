@@ -1,14 +1,17 @@
 # Employee Payroll Management System
 
-A database project for employee payroll: departments, employees, salary
-records, bank account details, attendance and leave. The original scripts
-were written for Oracle SQL as part of an advanced DBMS course and live in
+A schema and calculation exercise from an advanced DBMS course — not a
+payroll product. It models departments, employees, salary records and
+bank account details; the original Oracle scripts also cover attendance,
+leave, projects and education, and live in
 `Employee-Payroll-Management-System/` together with the project report.
+There is no login and no payslip generation.
 
-To make the schema easy to run anywhere, `sql/` contains a cleaned-up
-version for SQLite with the same core tables, a small seed dataset, and
-queries for monthly net pay and department headcount. `payroll.py` holds
-the net-pay calculation used by those queries, with tests.
+To make the core schema easy to run anywhere, `sql/` contains a cleaned-up
+version for SQLite with departments, employees, accounts and salary tables,
+a small seed dataset, and queries for net pay per employee, payroll cost
+by department, and employees missing bank details. `payroll.py` holds the
+same net-pay calculation in Python, with tests checking the two agree.
 
 ## Layout
 
